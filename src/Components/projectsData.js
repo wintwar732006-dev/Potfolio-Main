@@ -2,6 +2,7 @@
 import Project1 from '../assets/project1.png'
 import Project2 from '../assets/project2.png'
 import Project3 from '../assets/project3.png'
+import Project4 from '../assets/project4.mp4'
 
 export const projects = [
   {
@@ -43,6 +44,19 @@ export const projects = [
     links: {
       live: "",
       githubUrl: "", 
+    }
+  },
+  {
+    id: 4, 
+    title: "Mee Eain",
+    category: "WebApp", 
+    year: 2026, 
+    description: "An educational website that guide students who don't know which career is fit with in IT field by quiz. Step by step roadmap, free resources and to shcolarship and job ready level with the aid of AI.",
+    image: Project4, 
+    tags: ["React", "TailwindCss"], 
+    links: {
+      live: "https://mee-eain-code-byte-8nrv.vercel.app/",
+      githubUrl: "https://github.com/wintwar732006-dev/Mee-Eain-CodeByte",
     }
   }
 ];

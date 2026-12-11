@@ -61,7 +61,7 @@ function About(){
               }}
               onMouseEnter = {() => setShowSpotlight(true)}
               onMouseLeave = {() => setShowSpotlight(false)}
-              className=" font-[poppins] text-[1rem] text-gray-700 lg:text[2rem] px-5"> 
+              className=" font-[poppins] text-[1rem] text-gray-700 lg:text[2rem] px-5 indent-8 text-balance line-spacing-1"> 
              I'm <span className="font-[poppins] text-black font-bold text-[1.1rem]">Hsu Wint War Htet</span>, a frontend developer who is still learning. 
              I like making clean, modern websites. Backend development is still
               challenging for me, but I'm trying to learn it so I can become a 
