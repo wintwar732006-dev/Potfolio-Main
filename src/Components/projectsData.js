@@ -2,11 +2,14 @@
 import Project1 from '../assets/project1.png'
 import Project2 from '../assets/project2.png'
 import Project3 from '../assets/project3.png'
-import Project4 from '../assets/project4.mp4'
+import Project4 from '../assets/project4.png'
+import Project5 from '../assets/project5.png'
 
 export const projects = [
   {
     id: 1, 
+    status: "Completed",
+    work: "Solo",
     title: "Coffee Shop", 
     category: "Website", 
     year: "2026", 
@@ -20,6 +23,8 @@ export const projects = [
   },
   {
     id: 2, 
+    status: "Completed",
+    work: "Solo",
     title: "UI Playground", 
     category: "Website", 
     year: "2026",
@@ -35,6 +40,8 @@ export const projects = [
   
   {
     id: 3, 
+    status: "Completed",
+    work: "Solo",
     title: "Personal Portfolio", 
     category: "Website", 
     year: "2026", 
@@ -48,6 +55,8 @@ export const projects = [
   },
   {
     id: 4, 
+    status: "Continue",
+    work: "CodeByte Team",
     title: "Mee Eain",
     category: "WebApp", 
     year: 2026, 
@@ -57,6 +66,21 @@ export const projects = [
     links: {
       live: "https://mee-eain-code-byte-8nrv.vercel.app/",
       githubUrl: "https://github.com/wintwar732006-dev/Mee-Eain-CodeByte",
+    }
+  }, 
+  {
+    id:5, 
+    status: "Continue", 
+    work: "Solo",
+    title: "Naung-Yoe Home Cleaning Services", 
+    category: "Website", 
+    year: 2026, 
+    description: "Home cleaning service website where users can take booking from web.", 
+    image: Project5, 
+    tags: ["React", "TailwindCss"], 
+    links: {
+      live: "https://naung-yoe-home-cleaning-service-r1f.vercel.app/", 
+      githubUrl: "https://github.com/wintwar732006-dev/Naung-Yoe-Home-Cleaning-Service", 
     }
   }
 ];

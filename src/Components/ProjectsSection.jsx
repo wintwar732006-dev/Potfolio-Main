@@ -7,6 +7,15 @@ import { motion } from 'motion/react'
 
 function ProjectsSection(){
 
+    const statusStyle = {
+        continue: {
+            text: "text-green-400", 
+        },
+        complete: {
+            text: "text-white",
+        }
+    }
+
     const containerVariants = {
         hidden : {opacity: 0}, 
         visible: {
@@ -46,7 +55,13 @@ function ProjectsSection(){
            whileInView= "visible"
            viewport = {{once: true, amount: 0.1}}
            className="grid grid-cols-1 md:grid-cols-1 lg:px-20  lg:grid-cols-2 lg:p-10  p-5 gap-10">
-             {projects.map((project) => (
+             {projects.map((project) => {
+                const currentStyle = statusStyle[project.status?.toLowerCase()] || {
+                    text: "text-white",
+                }
+             
+
+                return (
                 <motion.div 
                 variants={cardVariants}
                 whileHover={{y:-6}}
@@ -55,7 +70,8 @@ function ProjectsSection(){
                 className="p-5 as bg-black/90  text-white  border border-gray-600  ">
 
                     <div className="text-white flex justify-between mb-2 font-mono">
-                        <p className="">{project.year}</p>
+                            <p className="">{project.year}</p>
+                        <p className={currentStyle.text} >{project.status}</p>
                         <p>{project.category}</p>
                     </div>
 
@@ -77,9 +93,10 @@ function ProjectsSection(){
                         </div>
 
 
-                        <div className="flex w-full mt-5">
+                        <div className="flex justify-between w-full mt-5">
 
-                                <motion.a
+                                <div className="flex">
+                                    <motion.a
 
                                  whileHover = {{ scale: 1.04, y: -2}}
                                  whileTap = {{scale: 0.94}}
@@ -104,10 +121,16 @@ function ProjectsSection(){
                                     GitHub
                                     </a></button>
                                     </motion.div>
+                                </div>
+
+                            <p className="text-[0.7rem] px-3 font-mono font-bold py-2 border border-white rounded-lg">{project.work}</p>
+
+                                    
                        </div>
 
                 </motion.div>
-             ))}
+                ); 
+            })}
            </motion.div>
 
 
